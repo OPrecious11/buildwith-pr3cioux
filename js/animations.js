@@ -1,78 +1,72 @@
-/* ============================================================
-   NUMBER COUNTER ANIMATION
-   Triggers when numbers scroll into view
-   ============================================================ */
-
-   function animateCounter(el) {
-    const target = parseFloat(el.dataset.target);
-    const isDecimal = el.dataset.target.includes('.');
-    const suffix = el.dataset.suffix || '';
-    const duration = 1800; // ms
-    const startTime = performance.now();
-  
-    function update(currentTime) {
-      const elapsed = currentTime - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-  
-      // Ease out expo — fast start, smooth landing
-      const eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-  
-      const current = eased * target;
-  
-      el.textContent = isDecimal
-        ? current.toFixed(1) + suffix
-        : Math.floor(current) + suffix;
-  
-      if (progress < 1) {
-        requestAnimationFrame(update);
-      } else {
-        el.textContent = target + suffix;
-      }
-    }
-  
-    requestAnimationFrame(update);
+/* Scroll work is batched into one frame. Content is visible without JavaScript. */
+(() => {
+  'use strict';
+  const header = document.getElementById('site-header');
+  const progress = document.getElementById('scroll-progress');
+  const nav = [...document.querySelectorAll('.site-nav__link')];
+  const sections = nav.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  let ticking = false;
+  function paintScroll() {
+    const top = window.scrollY;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(1, top / max) : 0})`;
+    header.classList.toggle('is-scrolled', top > 24);
+    let active = '';
+    sections.forEach(section => { if (section.getBoundingClientRect().top <= 160) active = '#' + section.id; });
+    nav.forEach(link => {
+      if (link.getAttribute('href') === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    ticking = false;
   }
-  
-  /* Observe all counter elements */
-  const counters = document.querySelectorAll('[data-target]');
-  
-  const counterObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !entry.target.dataset.animated) {
-        entry.target.dataset.animated = 'true';
-        animateCounter(entry.target);
-      }
-    });
-  }, { threshold: 0.5 });
-  
-  counters.forEach(counter => counterObserver.observe(counter));
+  function queuePaint() { if (!ticking) { ticking = true; requestAnimationFrame(paintScroll); } }
+  window.addEventListener('scroll', queuePaint, { passive: true });
+  window.addEventListener('resize', queuePaint, { passive: true });
+  paintScroll();
+  const reveal = [...document.querySelectorAll('[data-reveal]')];
+  let observer;
+  const showAll = () => reveal.forEach(element => element.classList.add('is-visible'));
+  try {
+    if ('IntersectionObserver' in window && window.portfolioMotionAllowed?.()) {
+      observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -24px 0px' });
+      reveal.forEach(element => { element.classList.add('will-reveal'); observer.observe(element); });
+    } else { showAll(); }
+  } catch (_) { reveal.forEach(element => element.classList.remove('will-reveal')); }
+  window.addEventListener('portfolio-motion-change', () => { if (!window.portfolioMotionAllowed?.()) { showAll(); observer?.disconnect(); } });
 
-  /* ============================================================
-   SCROLL REVEAL ANIMATION
-   Sections fade + slide up as they enter view
-   ============================================================ */
-
-const revealElements = document.querySelectorAll(
-    '.work__header, .work__featured, .work__card, .skills__item, .skills__tool, .about__photo-wrap, .about__right, .testimonials__card, .resume__item, .resume__edu-item, .resume__extra-item, .blog__card, .contact__link'
-  );
-  
-  revealElements.forEach((el, i) => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(28px)';
-    el.style.transition = `opacity 0.6s ease ${i % 4 * 0.1}s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) ${i % 4 * 0.1}s`;
+  /* Gentle depth follows a mouse, with native scrolling and no cursor overlay. */
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const surfaces = [...document.querySelectorAll('.hero__visual, .project-stage')];
+  surfaces.forEach(surface => {
+    let frame = 0;
+    let point;
+    const reset = () => {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      surface.style.setProperty('--tilt-x', '0deg');
+      surface.style.setProperty('--tilt-y', '0deg');
+    };
+    surface.addEventListener('pointermove', event => {
+      if (!finePointer.matches || !window.portfolioMotionAllowed?.()) return;
+      point = { x: event.clientX, y: event.clientY };
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const box = surface.getBoundingClientRect();
+        if (!box.width || !box.height || !window.portfolioMotionAllowed?.()) return;
+        const x = Math.max(-1, Math.min(1, (point.x - box.left) / box.width * 2 - 1));
+        const y = Math.max(-1, Math.min(1, (point.y - box.top) / box.height * 2 - 1));
+        surface.style.setProperty('--tilt-x', `${x * 3}deg`);
+        surface.style.setProperty('--tilt-y', `${-y * 3}deg`);
+      });
+    }, { passive: true });
+    surface.addEventListener('pointerleave', reset);
+    surface.addEventListener('pointercancel', reset);
+    finePointer.addEventListener('change', reset);
+    window.addEventListener('portfolio-motion-change', reset);
   });
-  
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = '1';
-        entry.target.style.transform = 'translateY(0)';
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.1,
-    rootMargin: '0px 0px -60px 0px'
-  });
-  
-  revealElements.forEach(el => revealObserver.observe(el));
+})();

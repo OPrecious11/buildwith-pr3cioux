@@ -1,0 +1,5 @@
+/* Outfit: SIL Open Font License 1.1. See assets/fonts/Outfit-OFL.txt. */
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400;font-display:swap;src:url('../assets/fonts/outfit-400.woff') format('woff');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:500;font-display:swap;src:url('../assets/fonts/outfit-500.woff') format('woff');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url('../assets/fonts/outfit-600.woff') format('woff');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:700;font-display:swap;src:url('../assets/fonts/outfit-700.woff') format('woff');}
