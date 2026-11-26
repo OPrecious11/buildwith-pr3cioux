@@ -29,11 +29,11 @@ button,h1,h2,h3,p,blockquote{margin:0}
 .site-header{height:96px;padding:0 var(--gutter);position:fixed;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;gap:32px;z-index:60;background:#f4f0e9f5;border-bottom:1px solid transparent;transition:height .35s,border-color .35s}
 @supports(backdrop-filter:blur(12px)){.site-header{background:#f4f0e9dc;backdrop-filter:blur(20px)}}
 .site-header.is-scrolled{height:80px;border-color:var(--line)}
-.brand{display:flex;align-items:center;gap:14px}
-.brand__mark{position:relative;font:600 56px/.8 var(--display);letter-spacing:-.08em;padding-right:16px;color:var(--accent)}
-.brand__mark small{position:absolute;top:-2px;right:-2px;font:400 18px/1 var(--body)}
-.brand__name{font-size:11px;line-height:1.25;color:var(--muted)}
-.brand__name span{display:block;font-size:15px;color:var(--text);font-weight:500}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand__mark{display:block;width:44px;height:44px;flex:none;object-fit:contain}
+[data-theme="dark"] .brand__mark{filter:invert(1)}
+.brand__name{font-size:10px;line-height:1.1;letter-spacing:.08em;color:var(--text);font-weight:500}
+.brand__name span{display:block;margin-top:3px;font-size:18px;color:var(--text);font-weight:700;letter-spacing:-.045em}
 .site-nav{display:flex;align-items:center;gap:34px}
 .site-nav__link{font-size:13px;padding:12px 0;position:relative}
 .site-nav__link span{font-size:9px;vertical-align:super;margin-left:4px;color:var(--accent)}
@@ -267,7 +267,8 @@ h2 em,.about__heading span,.testimonials__heading span,.resume__heading span,.bl
 .contact__links a{padding-block:12px;min-height:44px}
 .contact__links a:hover{text-decoration:underline;text-underline-offset:6px}
 .site-footer{padding:32px var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:24px}
-.footer-brand{font:500 15px var(--display);letter-spacing:-.02em}
+.footer-brand{display:flex;align-items:center;gap:7px;font:500 15px var(--display);letter-spacing:-.02em}
+.footer-brand .brand__mark{width:24px;height:24px}
 .site-footer>span{color:var(--muted);font-size:8px;letter-spacing:.08em}
 .motion-toggle{padding:12px;background:none;color:var(--muted);font-size:10px;min-height:44px}
 .back-top{color:var(--muted);font-size:9px;letter-spacing:.08em;padding-block:12px;min-height:44px}
@@ -359,9 +360,10 @@ html.motion-paused{scroll-behavior:auto}
   :root{--gutter:24px}
   html{scroll-padding-top:80px}
   .site-header,.site-header.is-scrolled{height:76px;gap:18px}
-  .brand__mark{font-size:46px}
+  .brand{gap:8px}
+  .brand__mark{width:36px;height:36px}
   .brand__name{font-size:9px}
-  .brand__name span{font-size:13px}
+  .brand__name span{font-size:15px}
   .header-cta{display:none}
   .site-nav{position:absolute;left:0;right:0;top:76px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:18px;padding:18px var(--gutter)}
   .site-nav__link{font-size:13px}

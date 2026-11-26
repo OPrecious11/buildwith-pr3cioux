@@ -128,7 +128,12 @@
     const contribution = create('div');
     contribution.append(create('h3', '', project.contributionLabel || 'My contribution'), create('small', '', project.role), create('p', '', project.contribution));
     notes.append(brief, contribution); dialogBody.append(notes);
-    const live = create('a', 'button button--accent dialog-live-link', 'Visit the project ↗');
+    if (project.caseStudy) {
+      const caseStudy = create('a', 'button button--accent dialog-live-link', 'Read the full case study');
+      caseStudy.href = project.caseStudy;
+      dialogBody.append(caseStudy);
+    }
+    const live = create('a', project.caseStudy ? 'button dialog-live-link' : 'button button--accent dialog-live-link', 'Visit the project ↗');
     live.href = project.url; live.target = '_blank'; live.rel = 'noopener noreferrer'; dialogBody.append(live);
     updateGallery(); dialog.showModal(); dialog.scrollTop = 0;
     document.body.classList.add('modal-open'); $('#dialog-close').focus(); return true;

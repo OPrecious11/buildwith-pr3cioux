@@ -1,46 +1,90 @@
-/* Project notes and actual public website captures. */
+/* Project notes and actual project captures. */
 window.portfolioProjects = {
   "moovable": {
     "title": "Moovable",
     "category": "Product design · Brand · Logistics",
-    "role": "Lead Product Designer",
+    "role": "Lead Product Designer & Product Owner",
+    "caseStudy": "case-studies/moovable.html",
     "intro": "Africa’s Logistics Operating System. Bringing businesses, operators, and riders into one connected product experience.",
-    "brief": "Designing the full product suite for Africa’s Logistics Operating System, spanning a web platform, rider app, operator dashboard, and brand identity.",
-    "contribution": "Leading product and brand design across the web platform, rider app, operator dashboard, and visual identity system.",
+    "brief": "Turning WhatsApp-based logistics operations into centralised, role-based workflows across the Business, Operator and Admin portals and the Rider, Business and Operator apps.",
+    "contribution": "Designed 450+ major screens and modals, extended the existing design system, and hold Product Owner responsibilities including requirements interpretation, sprint collaboration and implementation review.",
     "url": "https://getmoovable.com",
     "views": [
       {
         "src": "assets/images/projects/moovable.jpg",
-        "alt": "Moovable website showing its logistics infrastructure and operator services",
-        "caption": "Public website · Landing experience",
+        "alt": "Moovable’s current homepage with shipping containers, logistics vehicles and the headline Africa moves. Moovable powers it.",
+        "caption": "Public homepage · Captured 26 November 2026",
         "width": 1348,
-        "height": 926
+        "height": 936
+      },
+      {
+        "src": "assets/images/projects/rider/home.webp",
+        "alt": "Moovable Rider App — Availability dashboard",
+        "caption": "Rider App · Availability dashboard · Original design export",
+        "width": 585,
+        "height": 1266
+      },
+      {
+        "src": "assets/images/projects/rider/offer.webp",
+        "alt": "Moovable Rider App — Incoming trip request",
+        "caption": "Rider App · Incoming trip request · Original design export",
+        "width": 585,
+        "height": 1266
+      },
+      {
+        "src": "assets/images/projects/rider/pickup-photo.webp",
+        "alt": "Moovable Rider App — Proof of pickup",
+        "caption": "Rider App · Proof of pickup · Original design export",
+        "width": 585,
+        "height": 1266
+      },
+      {
+        "src": "assets/images/projects/rider/complete.webp",
+        "alt": "Moovable Rider App — Delivery completion",
+        "caption": "Rider App · Delivery completion · Original design export",
+        "width": 585,
+        "height": 1266
       }
     ]
   },
   "kedailida": {
     "title": "KEDAILIDA",
-    "category": "Web design · Creative studio · Portfolio",
-    "role": "Multi-page studio website",
-    "roleLabel": "Format",
+    "category": "UX/UI · Visual direction · Frontend development",
+    "role": "UX/UI Design, Visual Direction & Frontend Development",
+    "roleLabel": "My role",
     "briefLabel": "The studio",
-    "contributionLabel": "The experience",
+    "contributionLabel": "My contribution",
     "intro": "Step into their world. An immersive web experience for a concept art and illustration studio.",
-    "brief": "KEDAILIDA is a concept art and illustration studio. Its website puts the studio’s artwork and imaginative worlds at the center of the experience.",
-    "contribution": "An image-led opening, a filterable artwork portfolio, and dedicated pages for services, the studio, and project inquiries.",
-    "url": "https://kedailida.vercel.app/",
+    "brief": "A new art-first digital home for a Nigerian concept art studio with a global ambition, designed to showcase its work and connect with publishers, animation studios and creative businesses.",
+    "contribution": "I led the UX/UI design, visual direction and frontend development, from international studio research and Figma to an immersive, interactive website.",
+    "url": "https://kedailida.com/",
+    "caseStudy": "case-studies/kedailida.html",
     "views": [
       {
         "src": "assets/images/projects/kedailida-home.jpg",
-        "alt": "KEDAILIDA’s immersive homepage with illustrated landscapes and the headline Step into our world",
-        "caption": "Studio homepage · Illustrated worlds",
+        "alt": "KEDAILIDA’s current cinematic illustration-led homepage with the headline Step into our world",
+        "caption": "Studio homepage · Current illustrated worlds",
         "width": 1348,
-        "height": 926
+        "height": 936
       },
       {
         "src": "assets/images/projects/kedailida-portfolio.jpg",
         "alt": "KEDAILIDA’s artwork portfolio with category filters and an illustration gallery",
         "caption": "Artwork portfolio · Categories and gallery",
+        "width": 1348,
+        "height": 936
+      },
+      {
+        "src": "assets/images/projects/kedailida-services.jpg",
+        "alt": "KEDAILIDA’s immersive character design service page with illustrated artwork, service details and an at-a-glance information card",
+        "caption": "Services · Character design",
+        "width": 1363,
+        "height": 936
+      },
+      {
+        "src": "assets/images/projects/kedailida-inquiry.jpg",
+        "alt": "The KEDAILIDA Start a Project page with creative discipline choices, packages and a project brief form",
+        "caption": "Project inquiry · From inspiration to a structured brief",
         "width": 1363,
         "height": 936
       }

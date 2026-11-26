@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A detailed case study of Moovable, covering the logistics challenge, six connected products, product ownership, design decisions and early validation.">
+  <title>Moovable — Buildwith_Pr3cioux</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/portfolio.css">
+  <link rel="stylesheet" href="../css/explore.css">
+  <link rel="stylesheet" href="../css/moovable-case.css">
+<link rel="stylesheet" href="../css/next.css">
+<script src="../js/theme.js"></script>
+<script src="../js/case-study.js" defer></script>
+<link rel="stylesheet" href="../css/studio.css">
+<script src="../js/command.js" defer></script>
+</head>
+<body class="moovable-case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="case-header">
+    <a class="brand" href="../index.html" aria-label="Buildwith Pr3cioux, home"><img class="brand__mark" src="../assets/brand-mark.svg" alt="" width="44" height="44"><span class="brand__name">buildwith<span>pr3ciouX</span></span></a>
+    <div class="case-header__actions"><a class="text-link" href="../projects.html">All projects</a><button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button></div>
+  </header>
+  <main class="case-main moovable-main" id="main">
+    <section class="moovable-intro" aria-labelledby="moovable-title">
+      <p class="eyebrow">Featured case study / Logistics operating system</p>
+      <div class="moovable-intro__title">
+        <h1 id="moovable-title">Moovable<span>.</span></h1>
+        <p>Designing a connected operating system for the people who move goods across Africa.</p>
+      </div>
+      <div class="moovable-intro__summary">
+        <p>From conversations and manual coordination to role-based logistics workflows, I led the design of a product ecosystem that connects businesses, logistics operators, riders, and administrators.</p>
+        <a class="button button--accent" href="https://getmoovable.com" target="_blank" rel="noopener noreferrer">Visit live project</a>
+      </div>
+      <dl class="moovable-meta">
+        <div><dt>My role</dt><dd>Lead Product Designer &amp; Product Owner</dd></div>
+        <div><dt>Timeline</dt><dd>January 2026 – Present</dd></div>
+        <div><dt>Scope</dt><dd>Web portals · Mobile apps</dd></div>
+        <div><dt>Collaboration</dt><dd>Six-person development team</dd></div>
+      </dl>
+    </section>
+
+    <figure class="moovable-cover">
+      <div class="moovable-cover__stage">
+        <div class="moovable-browser"><div class="moovable-browser__bar"><span aria-hidden="true"><i></i><i></i><i></i></span><span>Moovable · Public website</span></div>
+          <img src="../assets/images/projects/moovable.jpg" width="1348" height="936" alt="Moovable’s current homepage with shipping containers, logistics vehicles and the headline Africa moves. Moovable powers it." fetchpriority="high">
+        </div>
+      </div>
+      <figcaption>Moovable’s current public homepage · Captured 26 November 2026.</figcaption>
+    </figure>
+
+    <div class="moovable-stats" aria-label="Project scale">
+      <div><strong>450+</strong><span>Major screens and modals designed</span></div>
+      <div><strong>6</strong><span>Connected product surfaces</span></div>
+      <div><strong>6</strong><span>Developers collaborating on the product</span></div>
+    </div>
+
+    <nav class="case-contents" aria-label="Case study contents">
+      <a href="#problem">The problem</a>
+      <a href="#solution">The solution</a>
+      <a href="#operator-flow">Operator flow</a>
+      <a href="#rider-app">Rider app</a>
+      <a href="#role">My role</a>
+      <a href="#process">Design process</a>
+      <a href="#decisions">Design decisions</a>
+      <a href="#impact">Impact</a>
+    </nav>
+
+    <section class="moovable-section" id="problem" aria-labelledby="problem-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">Context &amp; problem</p>
+        <h2 id="problem-title">Logistics is a chain of <em>human decisions.</em></h2>
+      </div>
+      <div class="moovable-prose">
+        <p class="moovable-lead">Moving goods reliably requires several independent actors to coordinate the same delivery, often across different locations, devices and levels of operational responsibility.</p>
+        <p>At Moovable, the starting point was existing logistics activity coordinated through WhatsApp and other manual processes. Shipment details, rider communication, dispatch decisions and tracking updates lived across conversations. This made a shared understanding of each delivery difficult to maintain as activity grew.</p>
+        <p>My challenge was to translate the operational reality into a product structure that would be understandable to each participant, while supporting more complex requirements such as bulk shipments, fleet operations, geographical coverage, pricing and financial workflows.</p>
+      </div>
+      <div class="moovable-problem-grid">
+        <article><span class="moovable-tag">Coordination</span><h3>Fragmented information</h3><p>Shipment requests, rider updates and dispatch instructions can be spread across conversations, creating a need for centralised operational records.</p></article>
+        <article><span class="moovable-tag">Visibility</span><h3>Different roles, different needs</h3><p>Businesses need shipment visibility. Operators need fleet and dispatch control. Riders need actionable delivery information. Administrators need platform oversight.</p></article>
+        <article><span class="moovable-tag">Scale</span><h3>Manual work becomes complex</h3><p>High-volume deliveries, region boundaries, hub coverage, pricing and integrations require structured workflows that can support more than a single shipment.</p></article>
+      </div>
+    </section>
+
+    <section class="moovable-section" id="solution" aria-labelledby="solution-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">Product solution</p>
+        <h2 id="solution-title">One system. <em>Six experiences.</em></h2>
+      </div>
+      <div class="moovable-prose">
+        <p class="moovable-lead">Moovable brings the operational lifecycle into a connected, role-based logistics platform.</p>
+        <p>The product suite spans three web portals and three mobile apps. Each experience is tailored to a particular operational context, with a shared product language to connect the workflows that span multiple roles.</p>
+      </div>
+      <div class="ecosystem" aria-labelledby="ecosystem-title">
+        <div class="ecosystem__top"><h3 id="ecosystem-title">The product ecosystem</h3><span>6 connected surfaces</span></div>
+        <div class="ecosystem__core"><span>Moovable</span><p>Shared logistics workflows and operational information</p></div>
+        <div class="ecosystem__branches">
+          <div class="ecosystem__group">
+            <h4><span class="ecosystem__indicator" aria-hidden="true"></span>Web portals</h4>
+            <article><strong>Business Portal</strong><p>Shipment creation, tracking and business delivery management.</p></article>
+            <article><strong>Operator Portal</strong><p>Fleet management, dispatch and delivery operations.</p></article>
+            <article><strong>Admin Portal</strong><p>Platform and operational oversight.</p></article>
+          </div>
+          <div class="ecosystem__group">
+            <h4><span class="ecosystem__indicator ecosystem__indicator--mobile" aria-hidden="true"></span>Mobile apps</h4>
+            <article><strong>Rider App</strong><p>Assigned deliveries, communication and in-field updates.</p></article>
+            <article><strong>Business App</strong><p>Shipment management and tracking on the go.</p></article>
+            <article><strong>Operator App</strong><p>Mobile access to operator and dispatch workflows.</p></article>
+          </div>
+        </div>
+        <p class="ecosystem__caption">Product-scope diagram illustrating the six connected experiences.</p>
+      </div>
+      <div class="moovable-workflow" aria-labelledby="workflow-title">
+        <h3 id="workflow-title">How the experience comes together</h3>
+        <p>A high-level view of the delivery journey and the responsibilities the product supports.</p>
+        <ol class="moovable-flow">
+          <li><span class="flow__number">01</span><h4>Create</h4><p>Business prepares shipment details, individually or in bulk.</p></li>
+          <li><span class="flow__number">02</span><h4>Coordinate</h4><p>Operators manage coverage, fleet availability and dispatch.</p></li>
+          <li><span class="flow__number">03</span><h4>Deliver</h4><p>Riders handle delivery and communicate operational updates.</p></li>
+          <li><span class="flow__number">04</span><h4>Track &amp; reconcile</h4><p>Teams review progress, delivery records and financial activity.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="moovable-section" id="operator-flow" aria-labelledby="operator-flow-title">
+      <div class="moovable-section__heading"><p class="eyebrow">Interactive product overview</p><h2 id="operator-flow-title">From shipment <em>to delivery.</em></h2></div>
+      <div class="moovable-prose"><p>Operators coordinate shipment requests, fleet availability, dispatch, and delivery tracking in a connected workflow. Explore a representative delivery journey through the roles and information involved.</p></div>
+      <section class="case-showcase" aria-labelledby="flow-demo-title">
+        <h3 id="flow-demo-title">A delivery journey</h3><p>A conceptual walkthrough of the product workflow, based on the documented design scope and public product information. No live shipment is created.</p>
+        <div class="showcase-controls" role="group" aria-label="Delivery workflow step"><button type="button" data-flow-step="0" aria-pressed="true">Receive request</button><button type="button" data-flow-step="1" aria-pressed="false">Coordinate dispatch</button><button type="button" data-flow-step="2" aria-pressed="false">Track delivery</button><button type="button" data-flow-step="3" aria-pressed="false">Review outcome</button></div>
+        <div class="flow-demo"><div><h4 id="flow-title">Receive a shipment request</h4><p id="flow-description">A business creates a request and the operator reviews the delivery requirements in context.</p></div><div class="flow-demo__state" aria-live="polite"><small id="flow-role">Business → Operator</small><strong id="flow-state">Request received</strong><div aria-hidden="true"><span class="is-complete"></span><span></span><span></span><span></span></div></div></div>
+        <p class="flow-source">Explore the <a href="https://getmoovable.com/for-operators" target="_blank" rel="noopener noreferrer">public operator feature overview</a> or <a href="https://ops.getmoovable.com/" target="_blank" rel="noopener noreferrer">operator portal</a>. The portal requires an operator account.</p>
+      </section>
+    </section>
+
+
+    <section class="moovable-section" id="rider-app" aria-labelledby="rider-app-title">
+      <div class="moovable-section__heading"><p class="eyebrow">Mobile product design</p><h2 id="rider-app-title">A day in the life <em>of a rider.</em></h2></div>
+      <div class="moovable-prose">
+        <p class="moovable-lead">The Rider App brings delivery actions, trip evidence and everyday earnings information into one focused mobile experience.</p>
+        <p>As a connected surface of Moovable, the app needs to make the next action clear as riders move through a delivery. I designed states for availability, trip offers, arrival, photo evidence, completion and the surrounding operational needs of a rider.</p>
+      </div>
+      <section class="rider-showcase" id="rider-showcase" aria-labelledby="rider-showcase-title">
+        <div class="rider-showcase__intro"><div><p class="eyebrow">Original Figma designs</p><h3 id="rider-showcase-title">Explore the Rider App</h3></div><p>19 selected screens from the original design export. Choose a workflow, then select a screen to see the design and its purpose.</p></div>
+        <div class="showcase-controls rider-groups" role="group" aria-label="Rider app workflows"><button type="button" data-rider-group="trips" aria-pressed="true">Trip journey</button><button type="button" data-rider-group="history" aria-pressed="false">History &amp; exceptions</button><button type="button" data-rider-group="earnings" aria-pressed="false">Wallet &amp; expenses</button><button type="button" data-rider-group="support" aria-pressed="false">Support &amp; preferences</button></div>
+        <div class="rider-view">
+          <div class="rider-view__screen">
+            <button type="button" class="rider-screen-expand" aria-label="Expand rider app screen"><img id="rider-screen" src="../assets/images/projects/rider/home.webp" alt="Rider App — Go online" width="585" height="1266" loading="lazy" decoding="async"></button>
+          </div>
+          <div class="rider-view__detail">
+            <div aria-live="polite" aria-atomic="true"><span class="rider-count" id="rider-counter">1 / 9</span><h4 id="rider-screen-title">Go online</h4><p id="rider-screen-description">The rider dashboard makes availability visible with a clear online toggle, daily trip count, earnings and online time.</p></div>
+            <div class="rider-actions"><button type="button" class="icon-button" id="rider-prev" aria-label="Previous rider screen" disabled>←</button><button type="button" class="icon-button" id="rider-next" aria-label="Next rider screen">→</button><span>Select a screen below</span></div>
+            <div class="rider-thumbnails" id="rider-thumbnails" role="group" aria-label="Rider app screen previews"><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/home.webp" data-title="Go online" data-description="The rider dashboard makes availability visible with a clear online toggle, daily trip count, earnings and online time." aria-pressed="true"><img src="../assets/images/projects/rider/home-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Go online</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/offer.webp" data-title="Review a trip request" data-description="A time-sensitive incoming request gives the rider the pickup point, approximate destination area, distance and estimated fare, with accept and decline actions." aria-pressed="false"><img src="../assets/images/projects/rider/offer-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Review a trip request</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/pickup.webp" data-title="Navigate to pickup" data-description="A map, estimated arrival time, pickup and drop-off information and a prominent arrival action support the rider on the way to pickup." aria-pressed="false"><img src="../assets/images/projects/rider/pickup-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Navigate to pickup</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/pickup-proof.webp" data-title="Capture proof of pickup" data-description="The photo capture state and optional pickup notes make it clear what evidence is needed. The next action remains disabled until a photo is present." aria-pressed="false"><img src="../assets/images/projects/rider/pickup-proof-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Capture proof of pickup</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/pickup-photo.webp" data-title="Confirm pickup" data-description="After the photo is captured, the rider can review it, retake it if needed and begin the delivery." aria-pressed="false"><img src="../assets/images/projects/rider/pickup-photo-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Confirm pickup</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/destination.webp" data-title="Navigate to destination" data-description="The delivery in-progress state foregrounds the route, estimated arrival and destination-arrival action; it also provides access to trip contacts." aria-pressed="false"><img src="../assets/images/projects/rider/destination-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Navigate to destination</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/delivery-proof.webp" data-title="Capture proof of delivery" data-description="The completion flow requests photographic evidence, with optional delivery notes and a disabled confirmation action until proof is added." aria-pressed="false"><img src="../assets/images/projects/rider/delivery-proof-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Capture proof of delivery</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/delivery-photo.webp" data-title="Confirm delivery" data-description="The captured evidence is visible for review before the rider confirms delivery." aria-pressed="false"><img src="../assets/images/projects/rider/delivery-photo-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Confirm delivery</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="trips" data-src="../assets/images/projects/rider/complete.webp" data-title="Delivery complete" data-description="The confirmation screen summarises trip earnings, distance, duration and rating and provides a clear route back to the home screen." aria-pressed="false"><img src="../assets/images/projects/rider/complete-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Delivery complete</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="history" data-src="../assets/images/projects/rider/history.webp" data-title="Review trip history" data-description="Trip records and summary statistics make it possible to inspect completed, active and cancelled work." aria-pressed="false" hidden><img src="../assets/images/projects/rider/history-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Review trip history</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="history" data-src="../assets/images/projects/rider/cooldown.webp" data-title="Handle missed requests" data-description="A cooldown state after consecutive missed trips explains the pause and displays when new requests will resume." aria-pressed="false" hidden><img src="../assets/images/projects/rider/cooldown-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Handle missed requests</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="earnings" data-src="../assets/images/projects/rider/wallet.webp" data-title="Wallet overview" data-description="A balance, transaction actions, expense requests and earnings summaries give riders one place to review their financial activity." aria-pressed="false" hidden><img src="../assets/images/projects/rider/wallet-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Wallet overview</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="earnings" data-src="../assets/images/projects/rider/earnings.webp" data-title="Earnings breakdown" data-description="A visual earnings trend, completed trip count and breakdown make aggregated earnings easier to understand." aria-pressed="false" hidden><img src="../assets/images/projects/rider/earnings-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Earnings breakdown</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="earnings" data-src="../assets/images/projects/rider/fuel.webp" data-title="Request fuel expenses" data-description="The request flow uses an amount, active trip reference, optional supporting details and a step indicator before continuing to evidence." aria-pressed="false" hidden><img src="../assets/images/projects/rider/fuel-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Request fuel expenses</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="earnings" data-src="../assets/images/projects/rider/fuel-review.webp" data-title="Track expense requests" data-description="A status card, approval progress and request history make expense approval states visible." aria-pressed="false" hidden><img src="../assets/images/projects/rider/fuel-review-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Track expense requests</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="earnings" data-src="../assets/images/projects/rider/withdraw.webp" data-title="Review a withdrawal" data-description="The design displays the available balance, amount input, fee, estimated processing time and next action in one view." aria-pressed="false" hidden><img src="../assets/images/projects/rider/withdraw-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Review a withdrawal</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="support" data-src="../assets/images/projects/rider/preferences.webp" data-title="Notification preferences" data-description="Delivery and communication settings let riders choose how they receive updates." aria-pressed="false" hidden><img src="../assets/images/projects/rider/preferences-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="390"><span>Notification preferences</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="support" data-src="../assets/images/projects/rider/disputes.webp" data-title="Track disputes" data-description="A status-based list brings together active and resolved trip issues, with categories and progress labels." aria-pressed="false" hidden><img src="../assets/images/projects/rider/disputes-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="479"><span>Track disputes</span></button><button type="button" class="rider-thumb" data-rider-screen data-group="support" data-src="../assets/images/projects/rider/report.webp" data-title="Report a trip issue" data-description="A structured report asks for the issue category, description, involved party and urgency before evidence is added." aria-pressed="false" hidden><img src="../assets/images/projects/rider/report-thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="479"><span>Report a trip issue</span></button></div>
+          </div>
+        </div>
+        <div class="lab-toolbar"><a class="button button--accent" href="../prototypes.html#rider">Try the interactive rider prototype</a></div><p class="rider-note">Screen captures from the design file. Personal names and contact numbers are masked in selected views.</p>
+      </section>
+      <div class="moovable-problem-grid rider-decisions">
+        <article><h3>Clear next actions</h3><p>Each stage makes the current status and primary action visible, using task-focused bottom sheets, map context and distinct action states.</p></article>
+        <article><h3>Evidence as part of the flow</h3><p>Photo capture, review and optional notes connect proof to both pickup and delivery, helping the rider understand completion requirements.</p></article>
+        <article><h3>Operational transparency</h3><p>Trip history, earnings breakdowns, expense approval states and dispute status connect delivery work to the records riders need to review.</p></article>
+      </div>
+    </section>
+
+    <section class="moovable-section" id="role" aria-labelledby="role-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">My involvement</p>
+        <h2 id="role-title">Leading design.<br><em>Owning the product.</em></h2>
+      </div>
+      <div class="moovable-prose">
+        <p class="moovable-lead">My role combines end-to-end product design with Product Owner responsibilities. I work across the product lifecycle, translating operational requirements into usable experiences and helping the team agree on what to build.</p>
+        <p>Since joining in January 2026, I have designed 450+ major screens and modals across multi-module portals and role-based mobile experiences. I also extend an existing design system, maintain reusable components and collaborate with a six-person development team to turn designs into implemented product behaviour.</p>
+      </div>
+      <div class="moovable-role-grid">
+        <article>
+          <h3>Lead Product Designer</h3>
+          <p>My design responsibilities include:</p>
+          <ul>
+            <li>Translate operational research into user flows, information architecture and interfaces.</li>
+            <li>Design responsive and role-specific workflows across six product surfaces.</li>
+            <li>Explore complex geospatial interactions through independent research.</li>
+            <li>Extend the existing design system, component library and interaction patterns.</li>
+            <li>Document designs and review implementation fidelity before formal QA.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Product Owner</h3>
+          <p>My product responsibilities include:</p>
+          <ul>
+            <li>Interpret requirements with stakeholders and clarify expected feature behaviour.</li>
+            <li>Contribute to feature prioritisation and product roadmap conversations.</li>
+            <li>Work with developers on user flows, specifications and implementation decisions.</li>
+            <li>Participate in sprint planning, product demonstrations and feature reviews.</li>
+            <li>Help make release decisions and request corrections when implementation diverges from agreed designs.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="moovable-section" id="process" aria-labelledby="process-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">Approach &amp; design process</p>
+        <h2 id="process-title">From operational research <em>to delivery.</em></h2>
+      </div>
+      <div class="moovable-prose">
+        <p>A logistics operating system requires continual work across research, interaction design, requirements and engineering. My approach connects those activities so the design can evolve alongside the product.</p>
+      </div>
+      <ol class="moovable-process">
+        <li><div class="process__number">01</div><div><h3>Understand the operational reality</h3><p>Study how shipments, rider communication, dispatch and fleet activities were coordinated, including WhatsApp-based processes. Interpret operational needs and identify where a digital workflow can create clearer responsibilities and visibility.</p></div></li>
+        <li><div class="process__number">02</div><div><h3>Define the workflows and roles</h3><p>Translate the operational activities into centralised user flows across the Business, Operator and Admin portals and mobile apps. Map which role needs to act, which information supports that action, and how work passes between participants.</p></div></li>
+        <li><div class="process__number">03</div><div><h3>Design and maintain consistency</h3><p>Develop the screens and modals required for each module, extend the existing design system, and reuse established components and interaction patterns. This supports consistency across the suite as its scope expands.</p></div></li>
+        <li><div class="process__number">04</div><div><h3>Collaborate on implementation</h3><p>Work with the development team to agree on feature behaviour, interpret requirements and document designs. Sprint planning, product demonstrations and feature reviews create opportunities to resolve questions before release.</p></div></li>
+        <li><div class="process__number">05</div><div><h3>Review, validate and improve</h3><p>Review implemented interfaces and functionality against the approved designs before formal QA. Raise discrepancies for correction and incorporate feedback from early organisational testing into subsequent design decisions.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="moovable-section" id="decisions" aria-labelledby="decisions-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">Design decisions &amp; product detail</p>
+        <h2 id="decisions-title">Making complex operations <em>usable.</em></h2>
+      </div>
+      <div class="moovable-prose"><p>Beyond the main delivery journey, I designed modules that address the operational, financial and technical needs of a logistics business. Three areas illustrate the depth of that work.</p></div>
+
+      <div class="decision-list">
+        <article class="decision">
+          <div class="decision__heading">
+            <span class="moovable-tag">High-volume shipment creation</span>
+            <h3>Bulk deliveries &amp; CSV uploads</h3>
+            <p>Supporting businesses with repeated and large-volume shipment requests.</p>
+          </div>
+          <div class="decision__detail">
+            <h4>The challenge</h4><p>Entering delivery information individually becomes increasingly demanding for organisations managing many shipments. A bulk workflow has to translate spreadsheet data into a structured product experience.</p>
+            <h4>My contribution</h4><p>I designed bulk shipment creation and CSV upload experiences, alongside shipment creation and tracking. I considered how users could provide the required information, understand the upload workflow and continue managing the resulting shipments.</p>
+            <h4>What changed through feedback</h4><p>Veloura tested a shipment and shared feedback that informed changes to the bulk-shipment upload flow. That early validation brought an organisational user's perspective into further design work.</p>
+          </div>
+        </article>
+
+        <article class="decision">
+          <div class="decision__heading">
+            <span class="moovable-tag">Geospatial operations</span>
+            <h3>Geofencing, regions &amp; hubs</h3>
+            <p>Turning geographical rules into usable operational controls.</p>
+          </div>
+          <div class="decision__detail">
+            <h4>The challenge</h4><p>Logistics involves physical locations and boundaries. Teams need to work with service areas, hubs and regions, while understanding how geographical coverage relates to delivery operations.</p>
+            <h4>My contribution</h4><p>I designed geofencing and hub-management experiences covering geographic boundaries, region management and operational coverage. I conducted independent research into complex geospatial design challenges to inform the experience.</p>
+            <h4>The design focus</h4><p>Make the relationship between locations, boundaries and operational coverage understandable. The interface needs to help users work with geographical information while retaining the context of their logistics responsibilities.</p>
+          </div>
+        </article>
+
+        <article class="decision">
+          <div class="decision__heading">
+            <span class="moovable-tag">Operational infrastructure</span>
+            <h3>Pricing, wallets &amp; integrations</h3>
+            <p>Designing across the financial and technical layers of the platform.</p>
+          </div>
+          <div class="decision__detail">
+            <h4>The challenge</h4><p>A connected logistics system needs to support deliveries financially and technically. Pricing, balances, payouts and external integrations introduce different kinds of information and workflows.</p>
+            <h4>My contribution</h4><p>I designed distance- and location-based delivery pricing, wallets and payouts, API management, webhooks, partner integrations and developer settings.</p>
+            <h4>The design focus</h4><p>Present requirements in the context of the user's task, maintain clear information hierarchy and use consistent interaction patterns across operational and configuration-heavy modules.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="module-overview">
+        <div class="module-overview__heading"><h3>Work across the wider suite</h3><p>Selected modules and responsibilities from the product design scope.</p></div>
+        <div class="module-overview__grid">
+          <article><h4>Shipment operations</h4><p>Individual and bulk shipment creation, delivery tracking, delivery history and rider communication.</p></article>
+          <article><h4>Fleet &amp; dispatch</h4><p>Fleet management, operational coordination and dispatch workflows.</p></article>
+          <article><h4>Coverage &amp; hubs</h4><p>Geofencing, geographic boundaries, region management and operational coverage.</p></article>
+          <article><h4>Commercial tools</h4><p>Distance- and location-based pricing, wallets, payouts and billing records.</p></article>
+          <article><h4>Technical integrations</h4><p>API management, webhooks, partner integrations and developer settings.</p></article>
+          <article><h4>Design system</h4><p>Reusable components, consistent interactions and design documentation across the ecosystem.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="moovable-section moovable-impact" id="impact" aria-labelledby="impact-title">
+      <div class="moovable-section__heading">
+        <p class="eyebrow">Validation &amp; impact</p>
+        <h2 id="impact-title">Designed for <em>real operations.</em></h2>
+      </div>
+      <div class="moovable-prose">
+        <p class="moovable-lead">Early organisational use and adoption provided a real-world context for the product's continued development.</p>
+        <p>Veloura tested a shipment and provided feedback that informed changes to the bulk-shipment upload flow. M-KOPA and Veloura signed agreements to adopt the platform. These are early signals of organisational interest alongside the ongoing product work.</p>
+      </div>
+      <div class="impact-panel">
+        <p class="impact-panel__eyebrow">Reported platform operating scale</p>
+        <div class="impact-panel__stats">
+          <article><strong>₦2B+</strong><h3>Goods moved through Moovable</h3><p>Reported cumulative goods value handled through the platform.</p></article>
+          <article><strong>₦14M+</strong><h3>Goods value every two weeks</h3><p>Reported value of goods processed by the platform in a two-week period.</p></article>
+        </div>
+        <p class="impact-panel__note">Reported in my CV. These figures describe platform-wide goods value and do not represent company revenue.</p>
+      </div>
+      <div class="moovable-public-results">
+        <p class="eyebrow">Public platform figures</p>
+        <div class="moovable-public-results__grid">
+          <article><strong>2,000+</strong><h3>Pilot shipments processed</h3></article>
+          <article><strong>70+</strong><h3>Verified operators</h3></article>
+          <article><strong>72%</strong><h3>Operators active after three months</h3></article>
+        </div>
+        <p class="moovable-public-results__note">Reported on <a href="https://getmoovable.com/" target="_blank" rel="noopener noreferrer">Moovable’s public homepage</a>, reviewed 26 November 2026. These are platform-level figures. Design-specific outcome measurement is separate.</p>
+      </div>
+      <div class="moovable-role-grid moovable-results">
+        <article><h3>Design delivery</h3><p>450+ major screens and modals spanning six connected surfaces, with reusable interaction patterns and an extended design system.</p></article>
+        <article><h3>Product delivery &amp; learning</h3><p>Requirements collaboration, sprint involvement, implementation reviews and early customer feedback inform continuous refinement.</p></article>
+      </div>
+    </section>
+
+    <section class="moovable-section moovable-reflection" aria-labelledby="reflection-title">
+      <div class="moovable-section__heading"><p class="eyebrow">Reflection</p><h2 id="reflection-title">The work of connecting <em>the dots.</em></h2></div>
+      <div class="moovable-prose">
+        <p>This project reinforces how important it is to understand the operations behind an interface. Each role needs a clear experience for its own responsibilities, and the connections between those experiences are just as important.</p>
+        <p>Combining product ownership and design gives me the opportunity to work across the requirements, interface decisions, technical collaboration and implementation review that turn a complex product into a coherent experience. Moovable is an ongoing project, and continued customer feedback remains part of the product's development.</p>
+      </div>
+      <a class="button button--accent" href="https://getmoovable.com" target="_blank" rel="noopener noreferrer">Explore Moovable</a>
+    </section>
+    <nav class="case-footer" aria-label="Project navigation">
+      <a class="button" href="../index.html#work">Back to selected work</a>
+      <a class="button button--accent" href="kedailida.html">Next case study · KEDAILIDA</a>
+    </nav>
+  </main>
+</body>
+</html>
